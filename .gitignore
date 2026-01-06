@@ -1,0 +1,4 @@
+.vscode
+lwc
+lwc.o
+*-protocol.h
